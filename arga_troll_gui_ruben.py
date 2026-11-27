@@ -355,7 +355,7 @@ Lycka till!\n"""
         """Försöker visa de 10 högsta poängen i scores.txt."""
         self.txt_scores.delete(1.0, tk.END)
         try:
-            with open("sccores.txt", "r") as file:
+            with open("scores.txt", "r") as file:
                 scores = file.readlines()
                 for word in scores[:10]:
                     self.txt_scores.insert(tk.END, word)
